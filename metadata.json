@@ -1,0 +1,6 @@
+{
+  "name": "TIME MONEY CALCULATOR",
+  "description": "Mobile-first shift calculator, live work timer, and daily earnings ledger supporting Indian Rupees (₹), dark and light modes, and permanent cloud or local saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
